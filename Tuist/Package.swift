@@ -7,7 +7,7 @@ import ProjectDescriptionHelpers
 
 let packageSettings = PackageSettings(
     productTypes: [:],
-    //Al asignar baseSettings Tuist generará los proyectos de todas las dependencias SPM con las configuraciones Dev, QA y Prod, ya que los FHK solo tiene Debug y Release
+    /// 👇 Al asignar baseSettings Tuist generará los proyectos de todas las dependencias SPM con las configuraciones Dev, QA y Prod, ya que los FHK solo tiene Debug y Release
     baseSettings: .settings(
         configurations: [
             .dev,

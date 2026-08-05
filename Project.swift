@@ -1,3 +1,10 @@
+//
+//  Project.swift
+//  tuistdemo
+//
+//  Created by fleon  on 31/7/26.
+//
+
 import ProjectDescription
 import ProjectDescriptionHelpers
 
@@ -84,5 +91,6 @@ let project = Project.makeApp(
     name: "tuistdemo",
     packages: [],
     targets: [homeTargets, rewardsTargets, goalsTargets, loansTargets, giftTargets, appTargets],
-    schemes: Scheme.makeAppSchemes(appName: "tuistdemo") + Scheme.makeExampleSchemes(moduleNames: modules)
+    schemes: Scheme.makeAppSchemes(
+        appName: "tuistdemo") + Scheme.makeExampleSchemes(moduleNames: modules)
 )
