@@ -1,0 +1,13 @@
+//
+//  QA.xcconfig
+//  tuistdemo
+//
+//  Created by fleon  on 3/8/26.
+//
+
+#include "Base.xcconfig"
+
+APP_NAME = TuistDemo (QA)
+PRODUCT_BUNDLE_IDENTIFIER = com.tuistdemo.app.qa
+BASE_URL = https:${SLASH}${SLASH}api-qa.tuistdemo.com
+APP_ICON_NAME = AppIcon-QA

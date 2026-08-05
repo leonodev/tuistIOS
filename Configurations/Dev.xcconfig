@@ -1,0 +1,13 @@
+//
+//  Dev.xcconfig
+//  tuistdemo
+//
+//  Created by fleon  on 3/8/26.
+//
+
+#include "Base.xcconfig"
+
+APP_NAME = TuistDemo (Dev)
+PRODUCT_BUNDLE_IDENTIFIER = com.tuistdemo.app.dev
+BASE_URL = https:${SLASH}${SLASH}api-dev.tuistdemo.com
+APP_ICON_NAME = AppIcon-Dev
